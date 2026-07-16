@@ -54,7 +54,7 @@ require_once __DIR__ . '/../includes/header.php';
 
 <div class="form-wrap">
   <h2>Welcome Back</h2>
-  <p class="sub">Log in to continue to Nyaya Sathi.</p>
+  <p class="sub">Log in to continue to Kanoon Sathi.</p>
 
   <?php if ($errors): ?>
     <div class="flash flash-error" style="margin:0 0 18px">

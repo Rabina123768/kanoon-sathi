@@ -20,7 +20,7 @@ require_once __DIR__ . '/includes/header.php';
   <div class="hero-inner">
     <div>
       <span class="hero-eyebrow">Nepal &middot; Legal Services Online</span>
-      <h1>Justice, made reachable for every Nepali.</h1>
+      <h1>Information, made reachable for every Nepali.</h1>
       <p class="lead">Kanoon Sathi connects you with verified lawyers across Nepal and
       guides you step-by-step through the documents you need for a birth certificate,
       citizenship, marriage registration, and more.</p>
@@ -29,12 +29,8 @@ require_once __DIR__ . '/includes/header.php';
         <a href="<?= BASE_URL ?>/auth/register.php" class="btn btn-outline">Create Free Account</a>
       </div>
     </div>
-    <div class="hero-seal">
-      <div class="hero-seal-inner">
-      <img src="logoo.png" alt="logo">
-    </div>
-    </div>
-  </div>
+  <div class="hero-seal"> <div class="hero-seal-inner"> <img src="images-removebg-preview.png" alt="logo"> </div> </div>
+
 </section>
 
 <section class="section">
@@ -64,7 +60,7 @@ require_once __DIR__ . '/includes/header.php';
     <div class="section-head">
       <span class="eyebrow">Verified Professionals</span>
       <h2>Talk to a licensed lawyer</h2>
-      <p>Every lawyer on Nyaya Sathi is reviewed and approved by our admin team
+      <p>Every lawyer on  Kanoon Sathi is reviewed and approved by our admin team
       before they can accept consultation requests.</p>
     </div>
     <div class="grid grid-3">
