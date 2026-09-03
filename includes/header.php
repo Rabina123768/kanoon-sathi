@@ -13,7 +13,7 @@
 <header class="site-header">
   <div class="header-inner">
 <a href="<?= BASE_URL ?>/index.php" class="brand">
-    <img src="<?= BASE_URL ?>/assets/logoo.png" style="width: 45px; " alt="Kanoon Sathi Logo" class="brand-logo">
+    <img src="<?= BASE_URL ?>../logoo.png" style="width: 100px; height: 100px;" alt="Kanoon Sathi Logo" class="brand-logo">
 
     <span class="brand-text">Kanoon Sathi</span>
 </a>

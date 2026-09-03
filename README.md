@@ -1,4 +1,4 @@
-# Nyaya Sathi — Legal Assistant Website for Nepal
+# Kanoon Sathi — Legal Assistant Website for Nepal
 
 A PHP + MySQL web platform connecting Nepali citizens with verified lawyers,
 and providing a searchable guide to the documents required for common civil
